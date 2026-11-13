@@ -16,7 +16,7 @@ const ButtonIcon = ({
 }) => {
   const button = (
     <button
-      className={`text-neutral-950 dark:text-white cursor-pointer flex hover:bg-hover w-10 h-10 items-center justify-center rounded-full disabled:opacity-30 transition-all duration-200 ${className ? className : ""} `}
+      className={`cursor-pointer flex hover:bg-hover w-10 h-10 items-center justify-center rounded-full disabled:opacity-30 transition-all duration-200 ${className ? className : ""} `}
       onClick={(e) => {
         e.preventDefault();
         onClick && onClick(e);

@@ -84,7 +84,7 @@ const Player = () => {
         </div>
 
         {/* Mini Player  */}
-        <div className="lg:hidden flex items-center relative bg-neutral-950">
+        <div className="lg:hidden flex items-center relative bg-neutral-950 text-white">
           {/* Takes only the remaining available space */}
           <div className="flex-1 min-w-0 p-2">
             <SourceDisplay />
@@ -94,11 +94,11 @@ const Player = () => {
           {/* Always keeps its natural width */}
           <div className="flex shrink-0 items-center justify-end relative z-20">
             <div className="mr-2">
-              <ButtonWebRtc className="text-white" />
+              <ButtonWebRtc />
             </div>
             <ButtonDsp />
             <ButtonQueue />
-            <PlayPauseButton className="text-white" />
+            <PlayPauseButton />
           </div>
         </div>
       </div>
